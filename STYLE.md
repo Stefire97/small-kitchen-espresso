@@ -12,8 +12,11 @@ Definitive, 31 December 2026. This file is the single source of truth for every 
 ## The channel in one line
 Espresso judged by centimetres in a small flat. Slogan: dimensions decide. Every reel teaches one concrete, measurable thing and points to one site article.
 
-## Visual world (v3, approved by Stefano 31 Dec 2026)
-- One kitchen set, always the same: warm wood counter, cream cupboards, sage tiles, terracotta accents, window light.
+## Visual world — hybrid clay-motion + clean diagrams (Stefano, 31 Dec 2026)
+- **Hybrid style, definitive**: a cute clay-motion / miniature stop-motion kitchen world (warm, tactile, handmade, mascot-led) with clean diagram overlays on top for numbers, flows, dials, spectra and checklists. Clay world carries emotion and memorability; diagrams carry clarity and saveability. Neither alone is the style: no flat empty diagram scenes, no clay scenes without readable numbers.
+- One kitchen set, always the same: warm wood counter, cream cupboards, sage tiles, terracotta accents, window light, cabinets/props filling the set.
+- **Full frame, always**: every scene fills the 1080x1920 frame top to bottom with kitchen, counter, cabinets, props or diagram content. **No empty lower half, no dead cream/brown bands, no wasted space** (check contact sheet: if bottom third is empty, redo framing before render).
+- Products realistic and solid within the clay world: faithful real-model shape/controls, grounded with contact shadows, perceptible in space; never generic cartoon machines, floating, tilted or white-rectangle cutouts.
 - **Counter reference: 60 cm deep × 120 cm wide. Shelf/cupboard underside: 50 cm above the counter**, visible in frame so fit under the shelf can be judged at a glance.
 - Small white asterisk label bottom-right in product scenes: `* counter 60x120cm · shelf 50cm`.
 - Camera: fixed height and perspective across scenes and across reels, so sizes are comparable. Products are concrete, solid 3D objects grounded on the counter with contact shadows. Nothing floats, tilts, or sits in a white rectangle/inset.
@@ -40,7 +43,7 @@ Espresso judged by centimetres in a small flat. Slogan: dimensions decide. Every
 ## Animation and editing
 - **HyperFrames** for animated diagrams: bars, footprints to scale, burr cross-sections, flow/timer numbers, kinetic type. Numbers are generated in code, never by an image model.
 - **FFmpeg** for cuts, assembly, loudness (−14 LUFS, −1 dBTP), export H.264 BT.709, ffprobe verification.
-- Motion: miniature stop-motion feel for mascot scenes; clean flat-vector diagrams for numbers. No morphing faces, no changing colours, no extra limbs/characters, no generated text inside scenes except code-rendered labels.
+- Motion: **movement in every scene** — mascot hops/walks/points, animated flows, turning dial, popping labels, sliding comparisons; miniature stop-motion feel in the clay world, clean flat-vector diagram overlays for numbers. No static scene held without motion except the final checklist hold. No morphing faces, no changing colours, no extra limbs/characters, no generated text inside scenes except code-rendered labels.
 - Transitions: hard cuts on action or quick 6–10 frame slides matching the diagram direction. No dissolves that blur measurements, no random zooms.
 - Safe zones: keep hook text top-third, captions lower-third above Instagram UI, nothing essential in the bottom 320 px or right rail.
 
@@ -59,7 +62,7 @@ Espresso judged by centimetres in a small flat. Slogan: dimensions decide. Every
 - AI label on. Alt text with the key numbers.
 
 ## QC gate — nothing ships below 8
-Isolated critic, nobody self-approves. Every category ≥8/10 honestly, no inflation: hook, visual clarity, mascot, product correctness, measures/scale, subtitles, audio, saveability, caption/CTA. Verify zoomed frames, pixel measures vs spec, extraction from spouts, one machine identity, final card design, loudness. Below 8 in any category = fix or hold, never publish.
+Isolated critic, nobody self-approves. Every category ≥8/10 honestly, no inflation: hook, visual clarity, mascot, product correctness, measures/scale, full-frame/no-empty-space, movement every scene, subtitles, audio, saveability, caption/CTA. Verify zoomed frames, pixel measures vs spec, extraction from spouts, one machine identity, final card design, loudness. Below 8 in any category = fix or hold, never publish.
 
 ## Prompt template for Stefano
 Stefano gives only the topic; Pinuccio returns script + assets; then this prompt goes to Antigravity:
